@@ -1,0 +1,10 @@
+2026-01-15 20:01:14,682 | INFO | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-15 20:01:15,646 | INFO | Response: {}
+2026-01-15 20:01:18,877 | ERROR | Invalid command format
+2026-01-15 20:04:51,779 | INFO | Request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-15 20:04:52,201 | INFO | Response: {}
+2026-01-15 20:09:19,999 | INFO | Request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.01}
+2026-01-15 20:09:20,802 | INFO | Response: {}
+2026-01-15 20:09:38,043 | INFO | Request: {'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 1.0}
+2026-01-15 20:09:38,490 | INFO | Response: {}
+2026-01-15 20:15:51,238 | ERROR | Invalid command format
